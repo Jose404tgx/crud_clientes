@@ -1,6 +1,6 @@
 <?php
 $host = "localhost";
-$db = "crud_db";
+$db = "bd";
 $user = "root";
 $pass = "";
 
